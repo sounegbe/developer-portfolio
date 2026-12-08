@@ -1,5 +1,18 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import PrintCvButton from "@/components/print-cv-button";
+
+export const metadata: Metadata = {
+  title: "CV | Solomon Unegbe — AI Engineer",
+  description: "Curriculum vitae of Solomon Unegbe, aspiring AI Engineer and Python Developer.",
+  alternates: { canonical: "/cv" },
+  openGraph: {
+    title: "CV | Solomon Unegbe — AI Engineer",
+    description: "Experience, technical skills, selected software projects, and education.",
+    url: "/cv",
+    type: "profile",
+  },
+};
 
 const skills = [
   ["Programming", "Python, JavaScript, TypeScript"],
@@ -40,7 +53,7 @@ const projects = [
 export default function CvPage() {
   return (
     <main className="min-h-screen px-4 py-10 text-slate-900 sm:px-6 sm:py-16">
-      <div className="mx-auto mb-6 flex max-w-4xl flex-wrap items-center justify-between gap-4 print:hidden">
+      <div className="cv-toolbar mx-auto mb-6 flex max-w-4xl flex-wrap items-center justify-between gap-4 print:hidden">
         <Link href="/" className="font-semibold text-teal-300 hover:text-teal-200">← Back to portfolio</Link>
         <PrintCvButton />
       </div>
