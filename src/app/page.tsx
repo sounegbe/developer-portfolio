@@ -30,6 +30,7 @@ const projects = [
 const navigation = [
   { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
+  { label: "CV", href: "/cv" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -46,6 +47,7 @@ export default function Home() {
             {navigation.map((item) => (
               <a key={item.href} href={item.href} className="transition hover:text-teal-300 focus-visible:text-teal-300">{item.label}</a>
             ))}
+            <Link href="/cv" className="rounded-full border border-teal-300/40 px-4 py-2 text-teal-200 transition hover:bg-teal-300/10">View CV</Link>
             <a href="https://github.com/sounegbe" target="_blank" rel="noopener noreferrer" className="rounded-full border border-white/20 px-4 py-2 text-white transition hover:border-teal-300 hover:text-teal-300">GitHub ↗</a>
           </nav>
         </header>
@@ -64,6 +66,7 @@ export default function Home() {
             <div className="mt-10 flex flex-wrap gap-4">
               <a href="#projects" className="inline-flex min-h-12 items-center justify-center rounded-full bg-teal-300 px-7 font-bold text-slate-950 transition hover:bg-teal-200">Explore my work <span aria-hidden="true" className="ml-2">↗</span></a>
               <a href="#contact" className="inline-flex min-h-12 items-center justify-center rounded-full border border-white/25 px-7 font-semibold text-white transition hover:border-teal-300 hover:text-teal-300">Get in touch</a>
+              <Link href="/cv" className="inline-flex min-h-12 items-center justify-center rounded-full border border-teal-300/40 px-7 font-semibold text-teal-200 transition hover:bg-teal-300/10">View my CV</Link>
             </div>
           </div>
           <div aria-label="Decorative AI-inspired graphic" className="relative mx-auto flex aspect-square w-full max-w-[420px] items-center justify-center">
